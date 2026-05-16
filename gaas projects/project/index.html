@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Poetry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Real eyes realize real lies</h1>
+        </header>
+
+        <main>
+            <section id="quote-card" class="quote-card">
+                <blockquote id="quote-text" class="quote-text">Stars cannot shine without darkness</blockquote>
+                <cite id="quote-author" class="quote-author"></cite>
+            </section>
+
+            <div class="actions">
+                <button id="new-quote-btn" class="btn btn--primary">
+                    New Quote
+                </button>
+                <button id="save-quote-btn" class="btn btn--secondary" aria-label="Save as favorite">
+                    ⭐ Save as Favorite
+                </button>
+            </div>
+
+            <p id="status-message" class="status" aria-live="polite"></p>
+
+            <section class="favorites">
+                <h2>My Favorites</h2>
+                <ul id="favorites-list" class="favorites-list"></ul>
+                <p id="favorites-empty" class="favorites-empty">
+                   We seek the light, yet hide in the shade of the truths we are too afraid to name.
+                </p>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
